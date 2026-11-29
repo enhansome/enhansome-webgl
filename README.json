@@ -49,7 +49,7 @@
                 "open_issues": 248,
                 "owner": "KhronosGroup",
                 "repo": "WebGL",
-                "stars": 2877,
+                "stars": 2878,
                 "topics": []
               },
               "first_seen": "2026-08-28T18:57:52.439Z"
@@ -73,7 +73,7 @@
                 "id": 23355681,
                 "language": "C++",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-28T15:30:44Z",
+                "last_commit": "2026-11-29T15:15:45Z",
                 "open_issues": 9,
                 "owner": "google",
                 "repo": "angle",
@@ -98,7 +98,7 @@
                 "open_issues": 248,
                 "owner": "KhronosGroup",
                 "repo": "WebGL",
-                "stars": 2877,
+                "stars": 2878,
                 "topics": []
               },
               "first_seen": "2026-08-28T18:57:52.439Z"
@@ -391,7 +391,7 @@
                 "id": 201173291,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-28T15:46:12Z",
+                "last_commit": "2026-11-29T06:40:54Z",
                 "open_issues": 0,
                 "owner": "hiloteam",
                 "repo": "Hilo3d",
@@ -498,7 +498,7 @@
                 "open_issues": 177,
                 "owner": "kripken",
                 "repo": "ammo.js",
-                "stars": 4616,
+                "stars": 4619,
                 "topics": []
               },
               "first_seen": "2026-08-28T18:57:52.439Z"
@@ -522,11 +522,11 @@
                 "id": 1205151444,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-28T08:09:48Z",
-                "open_issues": 3,
+                "last_commit": "2026-11-29T15:04:27Z",
+                "open_issues": 1,
                 "owner": "bonguynvan",
                 "repo": "tradecanvas",
-                "stars": 104,
+                "stars": 105,
                 "topics": [
                   "backtesting",
                   "candlestick-chart",
@@ -703,7 +703,7 @@
                 "id": 1019649473,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-27T21:23:48Z",
+                "last_commit": "2026-11-29T01:00:08Z",
                 "open_issues": 1,
                 "owner": "humanbydefinition",
                 "repo": "textmode.js",
@@ -842,7 +842,7 @@
                 "open_issues": 292,
                 "owner": "facebookarchive",
                 "repo": "react-360",
-                "stars": 8688,
+                "stars": 8687,
                 "topics": []
               },
               "first_seen": "2026-11-15T14:14:59.989Z"
@@ -895,7 +895,7 @@
             "open_issues": 103,
             "owner": "sindresorhus",
             "repo": "awesome",
-            "stars": 544256,
+            "stars": 544799,
             "topics": [
               "awesome",
               "awesome-list",
@@ -919,10 +919,10 @@
             "language": "Markdown",
             "license": "MIT",
             "last_commit": "2026-11-28T02:45:02Z",
-            "open_issues": 1,
+            "open_issues": 3,
             "owner": "ellisonleao",
             "repo": "magictools",
-            "stars": 17891,
+            "stars": 17901,
             "topics": [
               "art",
               "awesome",
@@ -960,7 +960,7 @@
             "open_issues": 280,
             "owner": "KhronosGroup",
             "repo": "glTF",
-            "stars": 7909,
+            "stars": 7910,
             "topics": []
           },
           "first_seen": "2026-08-28T18:57:52.439Z"
@@ -981,7 +981,7 @@
             "open_issues": 13,
             "owner": "vinjn",
             "repo": "awesome-vulkan",
-            "stars": 3734,
+            "stars": 3733,
             "topics": [
               "amd",
               "arm",
@@ -1045,7 +1045,7 @@
             "open_issues": 6,
             "owner": "mattdesl",
             "repo": "graphics-resources",
-            "stars": 1863,
+            "stars": 1862,
             "topics": []
           },
           "first_seen": "2026-08-28T18:57:52.439Z"
@@ -1055,7 +1055,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T15:46:44.984Z",
+    "last_updated": "2026-11-29T15:48:56.225Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome WebGL libraries, resources and much more",
@@ -1063,8 +1063,8 @@
       "id": 77980522,
       "language": null,
       "license": "CC0-1.0",
-      "last_commit": "2026-11-15T03:04:53Z",
-      "open_issues": 5,
+      "last_commit": "2026-11-28T22:00:47Z",
+      "open_issues": 2,
       "owner": "sjfricke",
       "repo": "awesome-webgl",
       "stars": 1548,
@@ -1082,7 +1082,7 @@
         "webgl-tutorials"
       ]
     },
-    "original_repository_sha": "2b1833c433e00c32f1f9619a188b4b8c0c6113e1",
+    "original_repository_sha": "85775ed07a01b9f750ff5248cd6ebd67d2c1e98f",
     "enhanced_repository": "enhansome/enhansome-webgl",
     "enhanced_repository_description": null,
     "title": "Awesome WebGL with stars"

@@ -73,11 +73,11 @@
                 "id": 23355681,
                 "language": "C++",
                 "license": "NOASSERTION",
-                "last_commit": "2026-12-02T01:52:54Z",
+                "last_commit": "2026-12-03T06:34:54Z",
                 "open_issues": 9,
                 "owner": "google",
                 "repo": "angle",
-                "stars": 4131,
+                "stars": 4132,
                 "topics": []
               },
               "first_seen": "2026-08-28T18:57:52.439Z"
@@ -315,7 +315,7 @@
                 "language": "JavaScript",
                 "license": "NOASSERTION",
                 "last_commit": "2025-02-11T05:57:58Z",
-                "open_issues": 9,
+                "open_issues": 7,
                 "owner": "capnmidnight",
                 "repo": "Primrose",
                 "stars": 534,
@@ -391,7 +391,7 @@
                 "id": 201173291,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-12-01T17:59:42Z",
+                "last_commit": "2026-12-02T14:29:18Z",
                 "open_issues": 1,
                 "owner": "hiloteam",
                 "repo": "Hilo3d",
@@ -498,7 +498,7 @@
                 "open_issues": 177,
                 "owner": "kripken",
                 "repo": "ammo.js",
-                "stars": 4622,
+                "stars": 4624,
                 "topics": []
               },
               "first_seen": "2026-08-28T18:57:52.439Z"
@@ -522,11 +522,11 @@
                 "id": 1205151444,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-12-01T17:51:31Z",
-                "open_issues": 1,
+                "last_commit": "2026-12-03T07:53:57Z",
+                "open_issues": 2,
                 "owner": "bonguynvan",
                 "repo": "tradecanvas",
-                "stars": 114,
+                "stars": 115,
                 "topics": [
                   "backtesting",
                   "candlestick-chart",
@@ -804,7 +804,7 @@
                 "open_issues": 0,
                 "owner": "alemart",
                 "repo": "encantar-js",
-                "stars": 124,
+                "stars": 125,
                 "topics": [
                   "aframe",
                   "ar",
@@ -842,7 +842,7 @@
                 "open_issues": 292,
                 "owner": "facebookarchive",
                 "repo": "react-360",
-                "stars": 8687,
+                "stars": 8686,
                 "topics": []
               },
               "first_seen": "2026-11-15T14:14:59.989Z"
@@ -863,7 +863,7 @@
                 "open_issues": 41,
                 "owner": "turbulenz",
                 "repo": "turbulenz_engine",
-                "stars": 5164,
+                "stars": 5167,
                 "topics": []
               },
               "first_seen": "2026-08-28T18:57:52.439Z"
@@ -895,7 +895,7 @@
             "open_issues": 102,
             "owner": "sindresorhus",
             "repo": "awesome",
-            "stars": 546062,
+            "stars": 546723,
             "topics": [
               "awesome",
               "awesome-list",
@@ -918,11 +918,11 @@
             "id": 21958186,
             "language": "Markdown",
             "license": "MIT",
-            "last_commit": "2026-12-01T12:23:38Z",
-            "open_issues": 2,
+            "last_commit": "2026-12-02T14:12:57Z",
+            "open_issues": 4,
             "owner": "ellisonleao",
             "repo": "magictools",
-            "stars": 17920,
+            "stars": 17937,
             "topics": [
               "art",
               "awesome",
@@ -956,8 +956,8 @@
             "id": 7921466,
             "language": "HTML",
             "license": "NOASSERTION",
-            "last_commit": "2026-12-01T17:10:46Z",
-            "open_issues": 262,
+            "last_commit": "2026-12-02T16:30:26Z",
+            "open_issues": 267,
             "owner": "KhronosGroup",
             "repo": "glTF",
             "stars": 7911,
@@ -1045,7 +1045,7 @@
             "open_issues": 6,
             "owner": "mattdesl",
             "repo": "graphics-resources",
-            "stars": 1862,
+            "stars": 1863,
             "topics": []
           },
           "first_seen": "2026-08-28T18:57:52.439Z"
@@ -1055,7 +1055,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T03:23:33.095Z",
+    "last_updated": "2026-12-03T08:05:25.668Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome WebGL libraries, resources and much more",
